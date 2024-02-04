@@ -36,8 +36,15 @@ performance.
 
 3. **Gear fault detection using convolutional neural networks**-> 
 In this, a labelled train dataset is used to train the CNN model for
-performing the gear fault diagnosis.Windows of data is used for testing the model
-so as to reduce the number of train samples.The whole dataset is reduced to 7138
-samples, each sample consiting of 100 datapoints and 5 features.
+performing the gear fault diagnosis. Windows of data is used for testing the model
+so as to reduce the number of train samples. The whole dataset is reduced to 7138
+samples, each sample consisting of 100 datapoints and 5 features.
 
+## 2.3 Final design 
+
+The solution chosen is the SVM algorithm for gear fault detection, as the implementation
+of the algorithm is easy. Also SVM algorithm provides better accuracy in
+higher dimensions and is memory efficient. The model requires both healthy and faulty
+data from the gears vibration signal, and this data is then classified into one of the two
+classes present (H or F), as explained in Chapter 3.
 
